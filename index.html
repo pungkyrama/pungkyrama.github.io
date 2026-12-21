@@ -1,0 +1,584 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <script>
+    try {
+      const savedTheme = localStorage.getItem("color-scheme");
+      document.querySelector('meta[name="color-scheme"]').content =
+        savedTheme === "light" || savedTheme === "dark" ? savedTheme : "light dark";
+    } catch {}
+  </script>
+  <title>Pungky Rama | Junior Full-Stack Programmer</title>
+  <meta name="description" content="Portfolio of Pungky Rama — Junior Full-Stack Programmer specializing in Go, NestJS, Laravel, Next.js, React, TypeScript, PostgreSQL, and Docker. Case studies for AUFICA, KosmikPod, and Warticket.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://pungkyrama.github.io/">
+  <meta property="og:title" content="Pungky Rama | Junior Full-Stack Programmer">
+  <meta property="og:description" content="Go, NestJS, Laravel, Next.js, React & Docker. Explore the AUFICA architecture overview, Warticket permanent case study, and CI-backed GitHub projects.">
+  <meta property="og:image" content="https://pungkyrama.github.io/assets/og-preview.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Pungky Rama | Junior Full-Stack Programmer">
+  <meta name="twitter:description" content="Building reliable full-stack web apps and financial systems. Open to Remote & Relocation.">
+  <meta name="twitter:image" content="https://pungkyrama.github.io/assets/og-preview.png">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231d4ed8'/%3E%3Ctext x='50%25' y='55%25' dominant-baseline='middle' text-anchor='middle' font-family='Arial,sans-serif' font-weight='800' font-size='28' fill='%23fff'%3EPR%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+  <script type="module" src="script.js"></script>
+</head>
+<body>
+  <a href="#main-heading" class="skip-link visually-hidden">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand">
+        <span class="brand-mark" aria-hidden="true">PR</span>
+        <span class="brand-name">Pungky Rama</span>
+      </a>
+
+      <nav aria-label="Primary" class="site-nav">
+        <ul>
+          <li><a href="#aufica">AUFICA</a></li>
+          <li><a href="#warticket">Warticket</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" id="theme-toggle" class="icon-btn" aria-label="Toggle color theme">
+          <svg class="theme-icon icon-to-dark" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <svg class="theme-icon icon-to-light" viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/>
+            <path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41m11.32-11.32 1.41-1.41" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+          <span class="visually-hidden label-to-dark">Switch to dark theme</span>
+          <span class="visually-hidden label-to-light">Switch to light theme</span>
+        </button>
+        <a href="cv/CV_Pungky_Rama_EN.pdf" class="btn btn-primary btn-sm" download>CV (EN)</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="status-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            Open to Junior Full-Stack &middot; Remote &amp; Relocation
+          </p>
+          <h1 id="main-heading" tabindex="-1">Full-stack web apps built for real business workflows.</h1>
+          <p class="hero-lead">
+            I&rsquo;m <strong>Pungky Rama</strong>, a Junior Full-Stack Programmer based in Yogyakarta with hands-on experience building end-to-end systems across <strong>Go, NestJS, Laravel, Next.js, React, TypeScript, PostgreSQL, and Docker</strong>.
+          </p>
+          <div class="hero-cta">
+            <a href="cv/CV_Pungky_Rama_EN.pdf" class="btn btn-primary" download>Download English CV (PDF)</a>
+            <a href="#warticket" class="btn btn-secondary">View Warticket Case Study</a>
+            <a href="https://github.com/pungkyrama" class="text-link" target="_blank" rel="noopener noreferrer">GitHub Profile &nearr;</a>
+          </div>
+          <ul class="stack-strip" aria-label="Core technologies">
+            <li>Go</li>
+            <li>TypeScript</li>
+            <li>NestJS</li>
+            <li>Laravel 13</li>
+            <li>React 19</li>
+            <li>Next.js</li>
+            <li>PostgreSQL 16</li>
+            <li>Redis 7</li>
+            <li>Docker</li>
+          </ul>
+        </div>
+
+        <aside class="hero-panel" aria-label="Engineering snapshot">
+          <h2 class="panel-title">Engineering Snapshot</h2>
+          <dl class="metrics-list">
+            <div>
+              <dt>Hands-On Experience</dt>
+              <dd>1 Year</dd>
+            </div>
+            <div>
+              <dt>Featured Systems</dt>
+              <dd>6 Apps</dd>
+            </div>
+            <div>
+              <dt>Public Repos</dt>
+              <dd>CI-Backed</dd>
+            </div>
+            <div>
+              <dt>Location / TZ</dt>
+              <dd>ID &middot; UTC+7</dd>
+            </div>
+          </dl>
+          <div class="panel-divider"></div>
+          <ul class="panel-highlights">
+            <li><strong>Private Flagship:</strong> AUFICA accounting platform (Go API + dual React SPAs)</li>
+            <li><strong>Archived Showcase:</strong> Warticket full ticketing walkthrough (8 screenshots)</li>
+            <li><strong>Public Organizations:</strong> Modular frontend/backend repos on GitHub</li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Flagship Private Case Study: AUFICA -->
+    <section id="aufica" class="section">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Featured Flagship &middot; Private Commercial Product</p>
+          <h2>AUFICA &mdash; Accounting &amp; Financial Reporting Platform</h2>
+          <p class="section-desc">
+            Designed for service, trading, and manufacturing businesses in Indonesia. The source repository remains <strong>private</strong> while prepared for commercial release &mdash; below is the public engineering overview without exposing proprietary source code.
+          </p>
+        </div>
+
+        <div class="flagship-card">
+          <div class="flagship-grid">
+            <div class="flagship-info">
+              <div class="badge-row">
+                <span class="badge badge-amber">Private Repo</span>
+                <span class="badge badge-blue">Active Development</span>
+                <span class="badge">Go</span>
+                <span class="badge">React + TypeScript</span>
+                <span class="badge">PostgreSQL 16</span>
+                <span class="badge">Docker</span>
+              </div>
+
+              <h3>Core Engineering Highlights</h3>
+              <ul class="feature-list">
+                <li><strong>Strict Interface Separation:</strong> Modular monorepo where 1 Go REST API serves 2 isolated React + TypeScript SPAs (User App &amp; Admin Console) alongside a shared TypeScript UI package.</li>
+                <li><strong>Ledger Integrity First:</strong> Double-entry bookkeeping with exact decimal arithmetic targeting <strong>Rp0 debit&ndash;credit variance</strong> and evidence-based reconciliation before period close.</li>
+                <li><strong>Least-Privilege Infrastructure:</strong> PostgreSQL 16 in Docker with a non-superuser application database role, optional Redis 7 caching, health/readiness probes, and automated integration tests.</li>
+                <li><strong>Implemented Today:</strong> Company &amp; team workspaces (Owner/Member roles, invite limits, attachments), journal approval workflows, general ledger, trial balance, and period controls.</li>
+              </ul>
+
+              <p class="note-box">
+                <strong>Honest Roadmap:</strong> Currently supports one commercial IDR book per calendar year with manual account entry. Next phases include business-type Chart of Accounts templates, operational transactions, manufacturing cost tracking, Indonesian tax reconciliation, and full financial statements.
+              </p>
+
+              <div class="card-actions">
+                <a href="mailto:pungkyrama@gmail.com?subject=AUFICA%20Private%20Demo%20%2F%20Inquiry" class="btn btn-primary">Request Private Demo</a>
+                <a href="https://github.com/pungkyrama" class="btn btn-secondary" target="_blank" rel="noopener noreferrer">View Overview on GitHub</a>
+              </div>
+            </div>
+
+            <figure class="diagram-frame">
+              <svg viewBox="0 0 460 320" role="img" aria-labelledby="aufica-arch-title">
+                <title id="aufica-arch-title">AUFICA high-level architecture diagram: two isolated React TypeScript SPAs sharing a UI package communicate with one Go REST API backed by least-privilege PostgreSQL 16 and optional Redis 7 inside Docker.</title>
+                <defs>
+                  <marker id="arrow-a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
+                    <path d="M0,1 L7,4 L0,7 Z" class="svg-arrow"/>
+                  </marker>
+                </defs>
+                <!-- Clients -->
+                <rect x="20" y="20" width="190" height="58" rx="10" class="svg-box svg-box-accent"/>
+                <text x="115" y="45" text-anchor="middle" class="svg-title">User App SPA</text>
+                <text x="115" y="64" text-anchor="middle" class="svg-sub">React + TypeScript</text>
+
+                <rect x="250" y="20" width="190" height="58" rx="10" class="svg-box svg-box-accent"/>
+                <text x="345" y="45" text-anchor="middle" class="svg-title">Admin Console SPA</text>
+                <text x="345" y="64" text-anchor="middle" class="svg-sub">Isolated React + TS</text>
+
+                <rect x="135" y="96" width="190" height="32" rx="8" class="svg-box-soft"/>
+                <text x="230" y="116" text-anchor="middle" class="svg-micro">Shared TypeScript UI Package</text>
+
+                <!-- Arrows to API -->
+                <line x1="115" y1="78" x2="185" y2="152" class="svg-line" marker-end="url(#arrow-a)"/>
+                <line x1="345" y1="78" x2="275" y2="152" class="svg-line" marker-end="url(#arrow-a)"/>
+
+                <!-- API -->
+                <rect x="90" y="156" width="280" height="58" rx="10" class="svg-box svg-box-primary"/>
+                <text x="230" y="181" text-anchor="middle" class="svg-title-inv">Single Go REST API</text>
+                <text x="230" y="200" text-anchor="middle" class="svg-sub-inv">RBAC &middot; Double-Entry &middot; Health Probes</text>
+
+                <!-- Arrows to Data -->
+                <line x1="180" y1="214" x2="135" y2="246" class="svg-line" marker-end="url(#arrow-a)"/>
+                <line x1="280" y1="214" x2="325" y2="246" class="svg-line" marker-end="url(#arrow-a)"/>
+
+                <!-- Docker Boundary -->
+                <rect x="20" y="242" width="420" height="68" rx="12" class="svg-boundary"/>
+                <rect x="34" y="250" width="215" height="50" rx="8" class="svg-box"/>
+                <text x="141" y="272" text-anchor="middle" class="svg-title">PostgreSQL 16 (Docker)</text>
+                <text x="141" y="289" text-anchor="middle" class="svg-micro">Least-privilege role &middot; Exact decimals</text>
+
+                <rect x="266" y="250" width="160" height="50" rx="8" class="svg-box-soft"/>
+                <text x="346" y="272" text-anchor="middle" class="svg-title">Redis 7 (Optional)</text>
+                <text x="346" y="289" text-anchor="middle" class="svg-micro">Caching layer</text>
+              </svg>
+              <figcaption>Public high-level architecture of AUFICA. Source code and internal financial rules stay private.</figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Permanent Case Study: Warticket -->
+    <section id="warticket" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Permanent Case Study &middot; Archived Live Capture (Dec 2026)</p>
+          <h2>Warticket (TiketEvent) &mdash; Multi-Role Event Ticketing Platform</h2>
+          <p class="section-desc">
+            Captured directly from the running application before its temporary demo hosting rotates offline &mdash; ensuring recruiters always have a fast, reliable walkthrough alongside the public repositories.
+          </p>
+        </div>
+
+        <div class="case-overview">
+          <div class="case-summary">
+            <div class="badge-row">
+              <span class="badge badge-green">Public Repos</span>
+              <span class="badge">Laravel 13</span>
+              <span class="badge">React 19</span>
+              <span class="badge">Tailwind CSS 4</span>
+              <span class="badge">Midtrans Snap</span>
+              <span class="badge">Docker &amp; Nginx</span>
+            </div>
+            <ul class="feature-list">
+              <li><strong>Dual User &amp; Organizer Workflows:</strong> Public storefront for event search, tier selection, and QR e-tickets paired with a separate Admin console for event CRUD, ticket tiers, order monitoring, and check-in scanning.</li>
+              <li><strong>Concurrency-Safe Checkout:</strong> Uses <strong>pessimistic quota locking</strong> during ticket reservation to prevent overselling under simultaneous buyer requests.</li>
+              <li><strong>Payment Webhook Automation:</strong> Integrates Midtrans Snap (Sandbox) callbacks to transition orders cleanly between <em>Pending</em>, <em>Paid</em>, and <em>Expired</em> states and issue QR tickets automatically.</li>
+              <li><strong>Containerized Delivery:</strong> Built for isolated Docker deployment behind Nginx with GitHub Actions CI checks.</li>
+            </ul>
+            <div class="card-actions">
+              <a href="https://github.com/ticketing-system-platform/backend-ticketing-system" class="btn btn-primary" target="_blank" rel="noopener noreferrer">Backend Repo</a>
+              <a href="https://github.com/ticketing-system-platform/ticketing-system-frontend" class="btn btn-secondary" target="_blank" rel="noopener noreferrer">Frontend Repo</a>
+              <a href="https://github.com/ticketing-system-platform" class="text-link" target="_blank" rel="noopener noreferrer">GitHub Org &nearr;</a>
+            </div>
+          </div>
+
+          <figure class="diagram-frame">
+            <svg viewBox="0 0 460 225" role="img" aria-labelledby="warticket-flow-title">
+              <title id="warticket-flow-title">Warticket request flow: Buyer selects ticket tiers in React 19, Laravel 13 API applies pessimistic quota locking, Midtrans Snap sends webhook status update, and Admin verifies issued QR ticket at check-in.</title>
+              <defs>
+                <marker id="arrow-w" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
+                  <path d="M0,1 L7,4 L0,7 Z" class="svg-arrow"/>
+                </marker>
+              </defs>
+              <rect x="16" y="24" width="124" height="58" rx="10" class="svg-box svg-box-accent"/>
+              <text x="78" y="49" text-anchor="middle" class="svg-title">Buyer SPA</text>
+              <text x="78" y="67" text-anchor="middle" class="svg-micro">Browse &amp; Select Tiers</text>
+
+              <line x1="140" y1="53" x2="164" y2="53" class="svg-line" marker-end="url(#arrow-w)"/>
+
+              <rect x="168" y="24" width="132" height="58" rx="10" class="svg-box svg-box-primary"/>
+              <text x="234" y="49" text-anchor="middle" class="svg-title-inv">Laravel 13 API</text>
+              <text x="234" y="67" text-anchor="middle" class="svg-sub-inv">Pessimistic Lock</text>
+
+              <line x1="300" y1="53" x2="324" y2="53" class="svg-line" marker-end="url(#arrow-w)"/>
+
+              <rect x="328" y="24" width="116" height="58" rx="10" class="svg-box"/>
+              <text x="386" y="49" text-anchor="middle" class="svg-title">Midtrans Snap</text>
+              <text x="386" y="67" text-anchor="middle" class="svg-micro">Sandbox Webhook</text>
+
+              <path d="M386,82 L386,118 L234,118 L234,136" fill="none" class="svg-line" marker-end="url(#arrow-w)"/>
+
+              <rect x="128" y="140" width="212" height="60" rx="10" class="svg-box svg-box-accent"/>
+              <text x="234" y="166" text-anchor="middle" class="svg-title">QR Ticket Issued &amp; Check-In</text>
+              <text x="234" y="185" text-anchor="middle" class="svg-micro">Camera QR Scanner + Manual Code Fallback</text>
+            </svg>
+            <figcaption>End-to-end checkout, payment webhook, and gate check-in flow. All screenshots below use seeded <code>.test</code> demo data.</figcaption>
+          </figure>
+        </div>
+
+        <h3 class="gallery-heading">Captured Screens <span class="gallery-hint">(Click any image to enlarge)</span></h3>
+
+        <div class="filter-bar" role="group" aria-label="Filter Warticket screenshots">
+          <button type="button" class="chip is-active" data-filter="all" aria-pressed="true">All (8)</button>
+          <button type="button" class="chip" data-filter="buyer" aria-pressed="false">Buyer Storefront (3)</button>
+          <button type="button" class="chip" data-filter="admin" aria-pressed="false">Admin Console (5)</button>
+        </div>
+
+        <div class="gallery-grid" id="warticket-gallery">
+          <article class="shot-card" data-category="buyer">
+            <button type="button" class="shot-trigger" data-index="0" aria-label="Enlarge Buyer Storefront Hero screenshot">
+              <img src="assets/warticket/buyer-hero.webp" alt="Warticket public buyer storefront featuring event search bar and upcoming event preview cards" width="1440" height="695" loading="lazy">
+            </button>
+            <header>
+              <h4>Storefront Hero &amp; Search</h4>
+              <span class="badge">Buyer</span>
+            </header>
+            <p>Clean landing page with keyword/city search, navigation across events, orders, and e-tickets.</p>
+          </article>
+
+          <article class="shot-card" data-category="buyer">
+            <button type="button" class="shot-trigger" data-index="1" aria-label="Enlarge Event Detail Page screenshot">
+              <img src="assets/warticket/buyer-event-detail.webp" alt="Jakarta Music Festival event detail page showing banner image, schedule, venue, and ticket selector panel" width="1440" height="695" loading="lazy">
+            </button>
+            <header>
+              <h4>Event Detail View</h4>
+              <span class="badge">Buyer</span>
+            </header>
+            <p>Structured event schedule, location card, description, and sticky ticket picker sidebar.</p>
+          </article>
+
+          <article class="shot-card" data-category="buyer">
+            <button type="button" class="shot-trigger" data-index="2" aria-label="Enlarge Ticket Tier Selection screenshot">
+              <img src="assets/warticket/buyer-ticket-tiers.webp" alt="Ticket tier selection showing Early Bird, Reguler, and VIP prices with live remaining stock and checkout button" width="1440" height="695" loading="lazy">
+            </button>
+            <header>
+              <h4>Tiered Ticket Selection</h4>
+              <span class="badge">Buyer</span>
+            </header>
+            <p>Real-time remaining quota across Early Bird, Regular, and VIP tiers with instant total calculation.</p>
+          </article>
+
+          <article class="shot-card" data-category="admin">
+            <button type="button" class="shot-trigger" data-index="3" aria-label="Enlarge Admin Dashboard screenshot">
+              <img src="assets/warticket/admin-dashboard.webp" alt="Admin dashboard showing total revenue banner, paid orders KPI, per-event sales progress bars, and recent orders" width="1440" height="695" loading="lazy">
+            </button>
+            <header>
+              <h4>Admin Sales Dashboard</h4>
+              <span class="badge badge-blue">Admin</span>
+            </header>
+            <p>Paid revenue summary, pending vs. issued tickets, check-in ratio, and per-event quota bars.</p>
+          </article>
+
+          <article class="shot-card" data-category="admin">
+            <button type="button" class="shot-trigger" data-index="4" aria-label="Enlarge Event Management Table screenshot">
+              <img src="assets/warticket/admin-events.webp" alt="Admin event management table displaying events with dates, Published or Draft statuses, quota sold, and CRUD actions" width="1440" height="695" loading="lazy">
+            </button>
+            <header>
+              <h4>Event Management CRUD</h4>
+              <span class="badge badge-blue">Admin</span>
+            </header>
+            <p>Manage event schedules, Draft vs. Published visibility, sold ratios, and quick tier shortcuts.</p>
+          </article>
+
+          <article class="shot-card" data-category="admin">
+            <button type="button" class="shot-trigger" data-index="5" aria-label="Enlarge Ticket Types Manager screenshot">
+              <img src="assets/warticket/admin-ticket-types.webp" alt="Admin ticket type manager form alongside table of Early Bird, Reguler, and VIP pricing, quota, sold, and remaining stock" width="1440" height="695" loading="lazy">
+            </button>
+            <header>
+              <h4>Ticket Tier &amp; Quota Editor</h4>
+              <span class="badge badge-blue">Admin</span>
+            </header>
+            <p>Per-event category pricing, total quota, sold counts, and remaining inventory management.</p>
+          </article>
+
+          <article class="shot-card" data-category="admin">
+            <button type="button" class="shot-trigger" data-index="6" aria-label="Enlarge Transactions List screenshot">
+              <img src="assets/warticket/admin-orders.webp" alt="Admin transactions log with status filter pills, search box, invoice codes, and Paid or Expired badges" width="1440" height="695" loading="lazy">
+            </button>
+            <header>
+              <h4>Transactions &amp; Status Filters</h4>
+              <span class="badge badge-blue">Admin</span>
+            </header>
+            <p>Filter orders across All, Pending, Paid, Expired, and Failed states with invoice/email search.</p>
+          </article>
+
+          <article class="shot-card" data-category="admin">
+            <button type="button" class="shot-trigger" data-index="7" aria-label="Enlarge QR Check-in Scanner screenshot">
+              <img src="assets/warticket/admin-qr-scanner.webp" alt="Admin QR code check-in scanner view with camera activation control, scan result panel, and manual ticket code input" width="1440" height="695" loading="lazy">
+            </button>
+            <header>
+              <h4>QR Gate Check-In Scanner</h4>
+              <span class="badge badge-blue">Admin</span>
+            </header>
+            <p>On-site camera QR verification panel paired with a manual ticket code lookup fallback.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Other Public Projects -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Public GitHub Organizations</p>
+          <h2>Additional Engineering Projects</h2>
+          <p class="section-desc">
+            Every project below separates backend and frontend cleanly across dedicated repositories, with automated GitHub Actions CI configured where listed.
+          </p>
+        </div>
+
+        <div class="projects-grid">
+          <article class="project-card">
+            <header>
+              <span class="badge badge-blue">Active POC</span>
+              <h3><a href="https://github.com/kosmikpod-deploy-container" class="card-link" target="_blank" rel="noopener noreferrer">KosmikPod</a></h3>
+            </header>
+            <div>
+              <p>Cloud container provisioning control plane featuring JWT + Redis authentication, embedded PostgreSQL 16 migrations, atomic IDR billing ledger, QRIS sandbox flow, and an OpenAI-compatible AI gateway with Docker health probes.</p>
+              <ul class="tag-list">
+                <li>Go</li>
+                <li>React 19</li>
+                <li>TypeScript</li>
+                <li>PostgreSQL 16</li>
+                <li>Redis 7</li>
+                <li>Docker</li>
+              </ul>
+            </div>
+            <footer>
+              <a href="https://github.com/kosmikpod-deploy-container/backend-go" target="_blank" rel="noopener noreferrer">Backend <span class="visually-hidden">for KosmikPod</span></a>
+              <a href="https://github.com/kosmikpod-deploy-container/frontend-react" target="_blank" rel="noopener noreferrer">Frontend <span class="visually-hidden">for KosmikPod</span></a>
+            </footer>
+          </article>
+
+          <article class="project-card">
+            <header>
+              <span class="badge">Prototype</span>
+              <h3><a href="https://github.com/SHOPEE-INTREGATED" class="card-link" target="_blank" rel="noopener noreferrer">Gesi Fresh Shopee</a></h3>
+            </header>
+            <div>
+              <p>Seller dashboard, HPP pricing calculator, and RESTful integration prototype aligned with Shopee Open Platform v2 workflows (catalog, inventory, orders &amp; pricing), verified end-to-end in Postman for client demos.</p>
+              <ul class="tag-list">
+                <li>Laravel 13</li>
+                <li>PHP</li>
+                <li>React</li>
+                <li>TypeScript</li>
+                <li>PostgreSQL</li>
+                <li>Postman</li>
+              </ul>
+            </div>
+            <footer>
+              <a href="https://github.com/SHOPEE-INTREGATED/backend-laravel" target="_blank" rel="noopener noreferrer">Backend <span class="visually-hidden">for Gesi Fresh Shopee</span></a>
+              <a href="https://github.com/SHOPEE-INTREGATED/frontend-reactts-user" target="_blank" rel="noopener noreferrer">Frontend <span class="visually-hidden">for Gesi Fresh Shopee</span></a>
+            </footer>
+          </article>
+
+          <article class="project-card">
+            <header>
+              <span class="badge badge-amber">R&amp;D &middot; Paused</span>
+              <h3><a href="https://github.com/sevaniq-ai" class="card-link" target="_blank" rel="noopener noreferrer">Sevaniq AI</a></h3>
+            </header>
+            <div>
+              <p>Multi-tenant AI customer support SaaS with real-time WebSockets, Gemini AI copilot/triage, and an isolated Platform Founder Admin SPA. Pragmatically paused after reviewing AI compute and API unit costs.</p>
+              <ul class="tag-list">
+                <li>NestJS</li>
+                <li>Next.js 16</li>
+                <li>React 19</li>
+                <li>Prisma</li>
+                <li>PostgreSQL</li>
+              </ul>
+            </div>
+            <footer>
+              <a href="https://github.com/sevaniq-ai/backend-nestjs" target="_blank" rel="noopener noreferrer">API <span class="visually-hidden">for Sevaniq AI</span></a>
+              <a href="https://github.com/sevaniq-ai/frontend-nextjs-user" target="_blank" rel="noopener noreferrer">Tenant Web <span class="visually-hidden">for Sevaniq AI</span></a>
+              <a href="https://github.com/sevaniq-ai/frontend-react-admin" target="_blank" rel="noopener noreferrer">Admin SPA <span class="visually-hidden">for Sevaniq AI</span></a>
+            </footer>
+          </article>
+
+          <article class="project-card">
+            <header>
+              <span class="badge badge-green">Full-Stack</span>
+              <h3><a href="https://github.com/pungkyrama/larashop-ecommerce-" class="card-link" target="_blank" rel="noopener noreferrer">Larashop</a></h3>
+            </header>
+            <div>
+              <p>Full-stack online store e-commerce platform combining a Laravel 13 REST API, Sanctum token authentication, a React 19 storefront, and responsive Tailwind CSS 4 styling.</p>
+              <ul class="tag-list">
+                <li>Laravel 13</li>
+                <li>Sanctum</li>
+                <li>PHP</li>
+                <li>React 19</li>
+                <li>Tailwind CSS 4</li>
+              </ul>
+            </div>
+            <footer>
+              <a href="https://github.com/pungkyrama/larashop-ecommerce-" target="_blank" rel="noopener noreferrer">Repository <span class="visually-hidden">for Larashop</span></a>
+            </footer>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills & Principles -->
+    <section id="skills" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Capabilities &amp; Approach</p>
+          <h2>How I Build Software</h2>
+        </div>
+
+        <div class="skills-grid">
+          <article class="skill-card">
+            <h3>Backend &amp; Languages</h3>
+            <p>Go, TypeScript, JavaScript, NestJS, PHP, Laravel 13, Sanctum, RESTful APIs, WebSockets</p>
+          </article>
+          <article class="skill-card">
+            <h3>Frontend &amp; UI</h3>
+            <p>Next.js 16, React 19, Vite, HTML5, CSS3, Tailwind CSS 4, Bootstrap</p>
+          </article>
+          <article class="skill-card">
+            <h3>Data &amp; Testing</h3>
+            <p>PostgreSQL 16, MySQL, Redis 7, Prisma, Query Optimization, Postman, k6 Load Testing</p>
+          </article>
+          <article class="skill-card">
+            <h3>DevOps &amp; Architecture</h3>
+            <p>Docker, Nginx, GitHub Actions (CI/CD), Git, Microservices, Clean Architecture, System Design</p>
+          </article>
+        </div>
+
+        <div class="principles-grid">
+          <article class="principle">
+            <h3>Transaction Integrity First</h3>
+            <p>Double-entry balance checks with exact decimals in AUFICA, atomic IDR billing in KosmikPod, and pessimistic quota locks in Warticket.</p>
+          </article>
+          <article class="principle">
+            <h3>Explicit Security Boundaries</h3>
+            <p>Isolated User vs. Admin SPAs, least-privilege database roles, and clear repository separation between backend services and clients.</p>
+          </article>
+          <article class="principle">
+            <h3>Pragmatic Engineering Judgment</h3>
+            <p>Documenting real constraints honestly and evaluating operational costs early &mdash; such as pausing Sevaniq AI before over-building.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="contact-card">
+          <div>
+            <p class="eyebrow">Get In Touch</p>
+            <h2>Let&rsquo;s build something reliable together.</h2>
+            <p class="contact-desc">
+              Available for <strong>Junior Full-Stack, Backend (Go / Laravel / NestJS), or Frontend (React / Next.js)</strong> roles &mdash; full-time, remote, or relocation from Yogyakarta, Indonesia.
+            </p>
+          </div>
+          <div class="contact-actions">
+            <a href="mailto:pungkyrama@gmail.com" class="btn btn-primary">Email pungkyrama@gmail.com</a>
+            <a href="cv/CV_Pungky_Rama_EN.pdf" class="btn btn-secondary" download>Download CV (EN PDF)</a>
+            <div class="contact-links">
+              <a href="https://github.com/pungkyrama" target="_blank" rel="noopener noreferrer">GitHub</a>
+              <span aria-hidden="true">&middot;</span>
+              <a href="https://www.threads.com/@pungkyrama" target="_blank" rel="noopener noreferrer">Threads @pungkyrama</a>
+              <span aria-hidden="true">&middot;</span>
+              <a href="tel:+6281225575719">+62 812-2557-5719</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 Pungky Rama &middot; Yogyakarta, Indonesia</p>
+      <p>Zero-dependency static site ready for GitHub Pages</p>
+    </div>
+  </footer>
+
+  <!-- Native Modal Lightbox for Warticket Screenshots -->
+  <dialog id="lightbox" closedby="any" aria-labelledby="lightbox-title" class="lightbox">
+    <div class="lightbox-head">
+      <h1 id="lightbox-title" class="lightbox-title">Screenshot Preview</h1>
+      <span id="lightbox-counter" class="lightbox-counter" aria-live="polite">1 / 8</span>
+      <form method="dialog">
+        <button type="submit" class="icon-btn" aria-label="Close screenshot preview" autofocus>&times;</button>
+      </form>
+    </div>
+    <figure class="lightbox-body">
+      <img id="lightbox-img" src="" alt="" width="1440" height="695">
+      <figcaption id="lightbox-caption"></figcaption>
+    </figure>
+    <div class="lightbox-nav">
+      <button type="button" id="lightbox-prev" class="btn btn-secondary btn-sm">&larr; Previous</button>
+      <button type="button" id="lightbox-next" class="btn btn-secondary btn-sm">Next &rarr;</button>
+    </div>
+  </dialog>
+</body>
+</html>

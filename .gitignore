@@ -1,0 +1,4 @@
+# Keep personal Threads drafts and job-hunting notes local (not published)
+docs/
+.DS_Store
+Thumbs.db
