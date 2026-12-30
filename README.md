@@ -1,11 +1,11 @@
 # pungkyrama.github.io
 
-Static engineering portfolio of **Pungky Rama** (Full-Stack Programmer), ready to publish for free on **GitHub Pages** at `https://pungkyrama.github.io`.
+Static engineering portfolio of **Pungky Rama** (Full-Stack Programmer), published with **GitHub Pages** at <https://pungkyrama.github.io>.
 
 ## What's Inside
 
 - `index.html`, `styles.css`, `script.js` — Zero-dependency responsive site with system-aware light/dark mode toggle, accessible `<dialog>` screenshot lightbox, and inline SVG architecture diagrams.
-- `assets/warticket/` — 8 cropped, WebP-optimized real UI captures of **Warticket (TiketEvent)** archived in December 2026 before demo hosting goes offline.
+- `assets/warticket/` — 8 WebP captures of an earlier **Warticket (TiketEvent)** interface. The current version is live at <https://warticket.my.id>.
 - `assets/og-preview.png` — 1200x630 social share preview banner (used by Threads, LinkedIn, X, and WhatsApp).
 - `cv/CV_Pungky_Rama_EN.pdf` — 1-page ATS-friendly English CV.
 - `.nojekyll` — Tells GitHub Pages to serve static files directly without Jekyll processing.

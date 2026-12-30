@@ -12,11 +12,11 @@
     } catch {}
   </script>
   <title>Pungky Rama | Full-Stack Programmer</title>
-  <meta name="description" content="Portfolio of Pungky Rama — Full-Stack Programmer specializing in Go, NestJS, Laravel, Next.js, React, TypeScript, PostgreSQL, and Docker. Case studies for AUFICA, KosmikPod, and Warticket.">
+  <meta name="description" content="Portfolio of Pungky Rama — Full-Stack Programmer specializing in Go, NestJS, Laravel, Next.js, React, TypeScript, PostgreSQL, and Docker. Featuring the AUFICA accounting system and the live LaraShop and Warticket applications.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://pungkyrama.github.io/">
   <meta property="og:title" content="Pungky Rama | Full-Stack Programmer">
-  <meta property="og:description" content="Go, NestJS, Laravel, Next.js, React & Docker. Explore the AUFICA architecture overview, Warticket permanent case study, and CI-backed GitHub projects.">
+  <meta property="og:description" content="Go, NestJS, Laravel, Next.js, React & Docker. Explore the AUFICA accounting system and the live LaraShop and Warticket applications.">
   <meta property="og:image" content="https://pungkyrama.github.io/assets/og-preview.png">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Pungky Rama | Full-Stack Programmer">
@@ -76,11 +76,11 @@
           </p>
           <h1 id="main-heading" tabindex="-1">Full-stack web apps built for real business workflows.</h1>
           <p class="hero-lead">
-            I&rsquo;m <strong>Pungky Rama</strong>, a Full-Stack Programmer based in Yogyakarta with hands-on experience building end-to-end systems across <strong>Go, NestJS, Laravel, Next.js, React, TypeScript, PostgreSQL, and Docker</strong>.
+            <strong>Pungky Rama</strong> is a Full-Stack Programmer based in Yogyakarta, skilled in end-to-end development with <strong>Go, NestJS, Laravel, Next.js, React, TypeScript, PostgreSQL, and Docker</strong>, and in complex business logic such as accounting, inventory costing, and payments.
           </p>
           <div class="hero-cta">
             <a href="cv/CV_Pungky_Rama_EN.pdf" class="btn btn-primary" download>Download English CV (PDF)</a>
-            <a href="#warticket" class="btn btn-secondary">View Warticket Case Study</a>
+            <a href="#aufica" class="btn btn-secondary">Explore AUFICA</a>
             <a href="https://github.com/pungkyrama" class="text-link" target="_blank" rel="noopener noreferrer">GitHub Profile &nearr;</a>
           </div>
           <ul class="stack-strip" aria-label="Core technologies">
@@ -100,16 +100,16 @@
           <h2 class="panel-title">Engineering Snapshot</h2>
           <dl class="metrics-list">
             <div>
-              <dt>Hands-On Experience</dt>
-              <dd>1 Year</dd>
+              <dt>Flagship System</dt>
+              <dd>AUFICA</dd>
             </div>
             <div>
-              <dt>Featured Systems</dt>
-              <dd>6 Apps</dd>
+              <dt>Backend</dt>
+              <dd>Go &middot; Laravel</dd>
             </div>
             <div>
-              <dt>Public Repos</dt>
-              <dd>CI-Backed</dd>
+              <dt>Frontend</dt>
+              <dd>React &middot; Next.js</dd>
             </div>
             <div>
               <dt>Location / TZ</dt>
@@ -118,8 +118,8 @@
           </dl>
           <div class="panel-divider"></div>
           <ul class="panel-highlights">
-            <li><strong>Private Flagship:</strong> AUFICA accounting platform (Go API + dual React SPAs)</li>
-            <li><strong>Archived Showcase:</strong> Warticket full ticketing walkthrough (8 screenshots)</li>
+            <li><strong>Private Flagship:</strong> AUFICA multi-branch accounting system (Go API + dual React SPAs)</li>
+            <li><strong>Live Applications:</strong> LaraShop and Warticket, open with demo accounts</li>
             <li><strong>Public Organizations:</strong> Modular frontend/backend repos on GitHub</li>
           </ul>
         </aside>
@@ -131,9 +131,9 @@
       <div class="container">
         <div class="section-head">
           <p class="eyebrow">Featured Flagship &middot; Private Commercial Product</p>
-          <h2>AUFICA &mdash; Accounting &amp; Financial Reporting Platform</h2>
+          <h2>AUFICA &mdash; Accounting &amp; Financial Reporting System</h2>
           <p class="section-desc">
-            Designed for service, trading, and manufacturing businesses in Indonesia. The source repository remains <strong>private</strong> while prepared for commercial release &mdash; below is the public engineering overview without exposing proprietary source code.
+            A multi-branch system for service, trading, and manufacturing businesses in Indonesia. Sales, purchasing, cash, stock, production, assets, and payroll all post to a single general ledger. The source repository remains <strong>private</strong> while prepared for commercial release &mdash; below is the public engineering overview without exposing proprietary source code.
           </p>
         </div>
 
@@ -151,14 +151,14 @@
 
               <h3>Core Engineering Highlights</h3>
               <ul class="feature-list">
-                <li><strong>Strict Interface Separation:</strong> Modular monorepo where 1 Go REST API serves 2 isolated React + TypeScript SPAs (User App &amp; Admin Console) alongside a shared TypeScript UI package.</li>
-                <li><strong>Ledger Integrity First:</strong> Double-entry bookkeeping with exact decimal arithmetic targeting <strong>Rp0 debit&ndash;credit variance</strong> and evidence-based reconciliation before period close.</li>
-                <li><strong>Least-Privilege Infrastructure:</strong> PostgreSQL 16 in Docker with a non-superuser application database role, optional Redis 7 caching, health/readiness probes, and automated integration tests.</li>
-                <li><strong>Implemented Today:</strong> Company &amp; team workspaces (Owner/Member roles, invite limits, attachments), journal approval workflows, general ledger, trial balance, and period controls.</li>
+                <li><strong>Accounting Engine:</strong> Double-entry journals with role-based approval, general ledger, and full reports for <strong>three Indonesian accounting standards</strong> (SAK EMKM, SAK EP, SAK Indonesia) across three business types. Every figure traces back to its journal and evidence.</li>
+                <li><strong>Inventory &amp; Production:</strong> <strong>Four costing methods</strong> (FIFO, moving average, periodic average, specific identification). Backdated entries recalculate the cost of goods sold. Production covers versioned bills of materials, work in progress, and overhead allocation.</li>
+                <li><strong>Data Integrity:</strong> Duplicate requests arriving at the same time are recorded once. The ledger is reconciled with cash, invoices, stock, assets, and payroll before a month can be locked, targeting <strong>Rp0 debit&ndash;credit variance</strong>.</li>
+                <li><strong>Architecture &amp; Scale:</strong> 1 Go REST API serves 2 isolated React + TypeScript SPAs on about 80 PostgreSQL tables, using a least-privilege database role. Tested with 125,650 ledger entries and matching balances.</li>
               </ul>
 
               <p class="note-box">
-                <strong>Honest Roadmap:</strong> Currently supports one commercial IDR book per calendar year with manual account entry. Next phases include business-type Chart of Accounts templates, operational transactions, manufacturing cost tracking, Indonesian tax reconciliation, and full financial statements.
+                <strong>Current Status:</strong> In development and not yet open to customers. SAK EMKM for service and trading businesses comes first. SAK EP, SAK Indonesia, and manufacturing have passed on test databases and will open after final review.
               </p>
 
               <div class="card-actions">
@@ -221,31 +221,32 @@
     <section id="warticket" class="section section-alt">
       <div class="container">
         <div class="section-head">
-          <p class="eyebrow">Permanent Case Study &middot; Archived Live Capture (Dec 2026)</p>
+          <p class="eyebrow">Live Application &middot; Open Demo</p>
           <h2>Warticket (TiketEvent) &mdash; Multi-Role Event Ticketing Platform</h2>
           <p class="section-desc">
-            Captured directly from the running application before its temporary demo hosting rotates offline &mdash; ensuring recruiters always have a fast, reliable walkthrough alongside the public repositories.
+            Concert ticketing from checkout to gate check-in. Open the live site, choose the User or Admin demo account, and press <strong>Masuk</strong> (Sign in). Payments run in Midtrans test mode.
           </p>
         </div>
 
         <div class="case-overview">
           <div class="case-summary">
             <div class="badge-row">
-              <span class="badge badge-green">Public Repos</span>
+              <span class="badge badge-green">Live</span>
               <span class="badge">Laravel 13</span>
               <span class="badge">React 19</span>
               <span class="badge">Tailwind CSS 4</span>
               <span class="badge">Midtrans Snap</span>
-              <span class="badge">Docker &amp; Nginx</span>
+              <span class="badge">Ubuntu VPS &amp; Nginx</span>
             </div>
             <ul class="feature-list">
               <li><strong>Dual User &amp; Organizer Workflows:</strong> Public storefront for event search, tier selection, and QR e-tickets paired with a separate Admin console for event CRUD, ticket tiers, order monitoring, and check-in scanning.</li>
               <li><strong>Concurrency-Safe Checkout:</strong> Uses <strong>pessimistic quota locking</strong> during ticket reservation to prevent overselling under simultaneous buyer requests.</li>
               <li><strong>Payment Webhook Automation:</strong> Integrates Midtrans Snap (Sandbox) callbacks to transition orders cleanly between <em>Pending</em>, <em>Paid</em>, and <em>Expired</em> states and issue QR tickets automatically.</li>
-              <li><strong>Containerized Delivery:</strong> Built for isolated Docker deployment behind Nginx with GitHub Actions CI checks.</li>
+              <li><strong>Tested &amp; Deployed:</strong> 100+ backend tests and Playwright browser tests. Runs on an Ubuntu VPS with Nginx, Supervisor, and HTTPS.</li>
             </ul>
             <div class="card-actions">
-              <a href="https://github.com/ticketing-system-platform/backend-ticketing-system" class="btn btn-primary" target="_blank" rel="noopener noreferrer">Backend Repo</a>
+              <a href="https://warticket.my.id/login" class="btn btn-primary" target="_blank" rel="noopener noreferrer">Open Live Demo</a>
+              <a href="https://github.com/ticketing-system-platform/backend-ticketing-system" class="btn btn-secondary" target="_blank" rel="noopener noreferrer">Backend Repo</a>
               <a href="https://github.com/ticketing-system-platform/ticketing-system-frontend" class="btn btn-secondary" target="_blank" rel="noopener noreferrer">Frontend Repo</a>
               <a href="https://github.com/ticketing-system-platform" class="text-link" target="_blank" rel="noopener noreferrer">GitHub Org &nearr;</a>
             </div>
@@ -285,7 +286,7 @@
           </figure>
         </div>
 
-        <h3 class="gallery-heading">Captured Screens <span class="gallery-hint">(Click any image to enlarge)</span></h3>
+        <h3 class="gallery-heading">Feature Walkthrough <span class="gallery-hint">(earlier interface, click any image to enlarge)</span></h3>
 
         <div class="filter-bar" role="group" aria-label="Filter Warticket screenshots">
           <button type="button" class="chip is-active" data-filter="all" aria-pressed="true">All (8)</button>
@@ -389,14 +390,36 @@
     <section id="projects" class="section">
       <div class="container">
         <div class="section-head">
-          <p class="eyebrow">Public GitHub Organizations</p>
-          <h2>Additional Engineering Projects</h2>
+          <p class="eyebrow">Public Repositories</p>
+          <h2>More Projects</h2>
           <p class="section-desc">
-            Every project below separates backend and frontend cleanly across dedicated repositories, with automated GitHub Actions CI configured where listed.
+            LaraShop is live with demo accounts. The other projects are smaller builds that explore cloud deployment, marketplace integration, and AI support.
           </p>
         </div>
 
         <div class="projects-grid">
+          <article class="project-card">
+            <header>
+              <span class="badge badge-green">Live</span>
+              <h3><a href="https://larashop.my.id" class="card-link" target="_blank" rel="noopener noreferrer">LaraShop</a></h3>
+            </header>
+            <div>
+              <p>Online store with an admin panel, from product variants and coupons to returns and refunds. Row locking prevents the same stock from being sold twice. 525 automated tests run on GitHub Actions.</p>
+              <ul class="tag-list">
+                <li>Laravel 13</li>
+                <li>Sanctum</li>
+                <li>React 19</li>
+                <li>MySQL</li>
+                <li>Tailwind CSS 4</li>
+              </ul>
+            </div>
+            <footer>
+              <a href="https://larashop.my.id/login?demo" target="_blank" rel="noopener noreferrer">Store Demo <span class="visually-hidden">for LaraShop</span></a>
+              <a href="https://panel.larashop.my.id/login?demo=1" target="_blank" rel="noopener noreferrer">Admin Demo <span class="visually-hidden">for LaraShop</span></a>
+              <a href="https://github.com/pungkyrama/larashop-ecommerce-" target="_blank" rel="noopener noreferrer">Code <span class="visually-hidden">for LaraShop</span></a>
+            </footer>
+          </article>
+
           <article class="project-card">
             <header>
               <span class="badge badge-blue">Active POC</span>
@@ -422,7 +445,7 @@
           <article class="project-card">
             <header>
               <span class="badge">Prototype</span>
-              <h3><a href="https://github.com/SHOPEE-INTREGATED" class="card-link" target="_blank" rel="noopener noreferrer">Gesi Fresh Shopee</a></h3>
+              <h3><a href="https://github.com/SHOPEE-INTEGRATED" class="card-link" target="_blank" rel="noopener noreferrer">Gesi Fresh Shopee</a></h3>
             </header>
             <div>
               <p>Seller dashboard, HPP pricing calculator, and RESTful integration prototype aligned with Shopee Open Platform v2 workflows (catalog, inventory, orders &amp; pricing), verified end-to-end in Postman for client demos.</p>
@@ -436,8 +459,8 @@
               </ul>
             </div>
             <footer>
-              <a href="https://github.com/SHOPEE-INTREGATED/backend-laravel" target="_blank" rel="noopener noreferrer">Backend <span class="visually-hidden">for Gesi Fresh Shopee</span></a>
-              <a href="https://github.com/SHOPEE-INTREGATED/frontend-reactts-user" target="_blank" rel="noopener noreferrer">Frontend <span class="visually-hidden">for Gesi Fresh Shopee</span></a>
+              <a href="https://github.com/SHOPEE-INTEGRATED/backend-laravel" target="_blank" rel="noopener noreferrer">Backend <span class="visually-hidden">for Gesi Fresh Shopee</span></a>
+              <a href="https://github.com/SHOPEE-INTEGRATED/frontend-reactts-user" target="_blank" rel="noopener noreferrer">Frontend <span class="visually-hidden">for Gesi Fresh Shopee</span></a>
             </footer>
           </article>
 
@@ -460,26 +483,6 @@
               <a href="https://github.com/sevaniq-ai/backend-nestjs" target="_blank" rel="noopener noreferrer">API <span class="visually-hidden">for Sevaniq AI</span></a>
               <a href="https://github.com/sevaniq-ai/frontend-nextjs-user" target="_blank" rel="noopener noreferrer">Tenant Web <span class="visually-hidden">for Sevaniq AI</span></a>
               <a href="https://github.com/sevaniq-ai/frontend-react-admin" target="_blank" rel="noopener noreferrer">Admin SPA <span class="visually-hidden">for Sevaniq AI</span></a>
-            </footer>
-          </article>
-
-          <article class="project-card">
-            <header>
-              <span class="badge badge-green">Full-Stack</span>
-              <h3><a href="https://github.com/pungkyrama/larashop-ecommerce-" class="card-link" target="_blank" rel="noopener noreferrer">Larashop</a></h3>
-            </header>
-            <div>
-              <p>Full-stack online store e-commerce platform combining a Laravel 13 REST API, Sanctum token authentication, a React 19 storefront, and responsive Tailwind CSS 4 styling.</p>
-              <ul class="tag-list">
-                <li>Laravel 13</li>
-                <li>Sanctum</li>
-                <li>PHP</li>
-                <li>React 19</li>
-                <li>Tailwind CSS 4</li>
-              </ul>
-            </div>
-            <footer>
-              <a href="https://github.com/pungkyrama/larashop-ecommerce-" target="_blank" rel="noopener noreferrer">Repository <span class="visually-hidden">for Larashop</span></a>
             </footer>
           </article>
         </div>
@@ -505,18 +508,18 @@
           </article>
           <article class="skill-card">
             <h3>Data &amp; Testing</h3>
-            <p>PostgreSQL 16, MySQL, Redis 7, Prisma, Query Optimization, Postman, k6 Load Testing</p>
+            <p>PostgreSQL 16, MySQL, Redis 7, Prisma, Query Optimization, Pest, Playwright, Postman, k6 Load Testing</p>
           </article>
           <article class="skill-card">
             <h3>DevOps &amp; Architecture</h3>
-            <p>Docker, Nginx, GitHub Actions (CI/CD), Git, Microservices, Clean Architecture, System Design</p>
+            <p>Docker, Nginx, Ubuntu VPS, GitHub Actions (CI/CD), Git, Modular Monolith, Clean Architecture, System Design</p>
           </article>
         </div>
 
         <div class="principles-grid">
           <article class="principle">
             <h3>Transaction Integrity First</h3>
-            <p>Double-entry balance checks with exact decimals in AUFICA, atomic IDR billing in KosmikPod, and pessimistic quota locks in Warticket.</p>
+            <p>Double-entry balance checks in AUFICA, stock locking in LaraShop, and pessimistic quota locks in Warticket.</p>
           </article>
           <article class="principle">
             <h3>Explicit Security Boundaries</h3>
@@ -562,7 +565,7 @@
   <footer class="site-footer">
     <div class="container footer-inner">
       <p>&copy; 2026 Pungky Rama &middot; Yogyakarta, Indonesia</p>
-      <p>Zero-dependency static site ready for GitHub Pages</p>
+      <p>Built with plain HTML, CSS, and JavaScript</p>
     </div>
   </footer>
 
