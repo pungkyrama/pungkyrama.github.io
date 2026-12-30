@@ -5,7 +5,7 @@ Static engineering portfolio of **Pungky Rama** (Full-Stack Programmer), publish
 ## What's Inside
 
 - `index.html`, `styles.css`, `script.js` — Zero-dependency responsive site with system-aware light/dark mode toggle, accessible `<dialog>` screenshot lightbox, and inline SVG architecture diagrams.
-- `assets/warticket/` — 8 WebP captures of an earlier **Warticket (TiketEvent)** interface. The current version is live at <https://warticket.my.id>.
+- `assets/larashop/` and `assets/warticket/` — WebP captures of the live **LaraShop** and **Warticket (TiketEvent)** sites, taken on 30 December 2026 with sample data. Files ending in `-thumb` are for the gallery, the others open in the lightbox.
 - `assets/og-preview.png` — 1200x630 social share preview banner (used by Threads, LinkedIn, X, and WhatsApp).
 - `cv/CV_Pungky_Rama_EN.pdf` — 1-page ATS-friendly English CV.
 - `.nojekyll` — Tells GitHub Pages to serve static files directly without Jekyll processing.

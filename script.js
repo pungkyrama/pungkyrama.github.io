@@ -36,68 +36,34 @@ window.addEventListener("storage", (event) => {
   }
 });
 
-// Warticket screenshot filter chips
-const filterButtons = document.querySelectorAll(".filter-bar .chip");
-const shotCards = document.querySelectorAll("#warticket-gallery .shot-card");
+// Screenshot galleries: filter chips, and wide cards so that every row stays full
+const visibleCards = (gallery) => [...gallery.querySelectorAll(".shot-card:not([hidden])")];
 
-filterButtons.forEach((btn) => {
-  btn.addEventListener("click", () => {
-    const filter = btn.dataset.filter;
-    filterButtons.forEach((other) => {
-      const active = other === btn;
-      other.classList.toggle("is-active", active);
-      other.setAttribute("aria-pressed", String(active));
-    });
-    shotCards.forEach((card) => {
-      card.hidden = filter !== "all" && card.dataset.category !== filter;
+function arrange(gallery) {
+  const cards = visibleCards(gallery);
+  const wide = [0, 4, 2][cards.length % 3];
+  cards.forEach((card, index) => card.classList.toggle("is-wide", index < wide));
+}
+
+document.querySelectorAll(".gallery").forEach((gallery) => {
+  const chips = gallery.querySelectorAll(".chip");
+  chips.forEach((chip) => {
+    chip.addEventListener("click", () => {
+      const { filter } = chip.dataset;
+      chips.forEach((other) => {
+        const active = other === chip;
+        other.classList.toggle("is-active", active);
+        other.setAttribute("aria-pressed", String(active));
+      });
+      gallery.querySelectorAll(".shot-card").forEach((card) => {
+        card.hidden = filter !== "all" && card.dataset.category !== filter;
+      });
+      arrange(gallery);
     });
   });
 });
 
-// Native <dialog> lightbox for Warticket screenshots
-const shots = [
-  {
-    src: "assets/warticket/buyer-hero.webp",
-    title: "Buyer Storefront Hero & Search",
-    caption: "Public landing page featuring keyword/city search, quick navigation, and upcoming events."
-  },
-  {
-    src: "assets/warticket/buyer-event-detail.webp",
-    title: "Event Detail View",
-    caption: "Structured schedule, venue card, event description, and sticky ticket picker sidebar."
-  },
-  {
-    src: "assets/warticket/buyer-ticket-tiers.webp",
-    title: "Tiered Ticket Selection",
-    caption: "Live remaining stock across Early Bird, Regular, and VIP tiers with real-time total calculation."
-  },
-  {
-    src: "assets/warticket/admin-dashboard.webp",
-    title: "Admin Sales Dashboard",
-    caption: "Paid revenue KPI banner, order status counts, check-in percentage, and per-event quota bars."
-  },
-  {
-    src: "assets/warticket/admin-events.webp",
-    title: "Event Management CRUD",
-    caption: "Manage schedules, Published vs. Draft status, sold ratios, and quick tier configuration."
-  },
-  {
-    src: "assets/warticket/admin-ticket-types.webp",
-    title: "Ticket Tier & Quota Editor",
-    caption: "Create and update per-event ticket categories, pricing, quota limits, and remaining stock."
-  },
-  {
-    src: "assets/warticket/admin-orders.webp",
-    title: "Transactions & Status Filters",
-    caption: "Filter orders by All, Pending, Paid, Expired, or Failed status and search by invoice or email."
-  },
-  {
-    src: "assets/warticket/admin-qr-scanner.webp",
-    title: "QR Gate Check-In Scanner",
-    caption: "On-site camera QR verification panel paired with a manual ticket code lookup fallback."
-  }
-];
-
+// Native <dialog> lightbox, filled from the visible cards of the gallery that was clicked
 const lightbox = document.getElementById("lightbox");
 const lbTitle = document.getElementById("lightbox-title");
 const lbCounter = document.getElementById("lightbox-counter");
@@ -105,21 +71,24 @@ const lbImg = document.getElementById("lightbox-img");
 const lbCaption = document.getElementById("lightbox-caption");
 const lbPrev = document.getElementById("lightbox-prev");
 const lbNext = document.getElementById("lightbox-next");
+let shots = [];
 let currentIndex = 0;
 
 function showShot(index) {
   currentIndex = (index + shots.length) % shots.length;
-  const item = shots[currentIndex];
-  lbTitle.textContent = item.title;
+  const card = shots[currentIndex];
+  lbTitle.textContent = card.querySelector("h4").textContent;
   lbCounter.textContent = `${currentIndex + 1} / ${shots.length}`;
-  lbImg.src = item.src;
-  lbImg.alt = item.title;
-  lbCaption.textContent = item.caption;
+  lbImg.src = card.querySelector(".shot-trigger").dataset.full;
+  lbImg.alt = card.querySelector("img").alt;
+  lbCaption.textContent = card.querySelector("p").textContent;
 }
 
 document.querySelectorAll(".shot-trigger").forEach((trigger) => {
   trigger.addEventListener("click", () => {
-    showShot(Number(trigger.dataset.index));
+    const card = trigger.closest(".shot-card");
+    shots = visibleCards(card.closest(".gallery"));
+    showShot(shots.indexOf(card));
     lightbox?.showModal();
   });
 });

@@ -41,6 +41,7 @@
       <nav aria-label="Primary" class="site-nav">
         <ul>
           <li><a href="#aufica">AUFICA</a></li>
+          <li><a href="#larashop">LaraShop</a></li>
           <li><a href="#warticket">Warticket</a></li>
           <li><a href="#projects">Projects</a></li>
           <li><a href="#skills">Skills</a></li>
@@ -217,8 +218,153 @@
       </div>
     </section>
 
-    <!-- Permanent Case Study: Warticket -->
-    <section id="warticket" class="section section-alt">
+    <!-- LaraShop -->
+    <section id="larashop" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Live Application &middot; Open Demo</p>
+          <h2>LaraShop &mdash; Online Store with Admin Panel</h2>
+          <p class="section-desc">
+            A full shopping flow, from product variants to returns and refunds. The demo account is already filled in on both sign-in pages, so just press <strong>Masuk</strong> (Sign in). Payments run in Midtrans test mode.
+          </p>
+        </div>
+
+        <div class="case-overview">
+          <div class="case-summary">
+            <div class="badge-row">
+              <span class="badge badge-green">Live</span>
+              <span class="badge">Laravel 13</span>
+              <span class="badge">React 19</span>
+              <span class="badge">MySQL</span>
+              <span class="badge">Tailwind CSS 4</span>
+              <span class="badge">Midtrans Snap</span>
+            </div>
+            <ul class="feature-list">
+              <li><strong>Complete Shopping Flow:</strong> Search and filters, size and color variants, guest cart, coupons, shipping simulation, order history, and returns per item.</li>
+              <li><strong>Safe Stock:</strong> Checkout, cancellation, and returns use <strong>row locking</strong>, so two buyers cannot get the same last item. Unpaid orders are cancelled automatically and the stock returns.</li>
+              <li><strong>Admin Panel:</strong> Sales dashboard, payment and return queues, a history of every stock change, and separate access for admin and staff.</li>
+              <li><strong>Tested &amp; Deployed:</strong> 525 Laravel tests and a browser test run on GitHub Actions. Runs on an Ubuntu VPS with Nginx and HTTPS.</li>
+            </ul>
+            <div class="card-actions">
+              <a href="https://larashop.my.id/login?demo" class="btn btn-primary" target="_blank" rel="noopener noreferrer">Open Store Demo</a>
+              <a href="https://panel.larashop.my.id/login?demo=1" class="btn btn-secondary" target="_blank" rel="noopener noreferrer">Open Admin Demo</a>
+              <a href="https://github.com/pungkyrama/larashop-ecommerce-" class="text-link" target="_blank" rel="noopener noreferrer">Source Code &nearr;</a>
+            </div>
+          </div>
+
+          <figure class="device-showcase">
+            <div class="device-stage">
+              <img class="device-desktop" src="assets/larashop/showcase-desktop.webp" alt="LaraShop home page on a desktop screen" width="1200" height="750" loading="lazy">
+              <img class="device-phone" src="assets/larashop/showcase-phone.webp" alt="LaraShop product page on a phone" width="480" height="1039" loading="lazy">
+            </div>
+            <figcaption>One responsive React storefront for desktop and mobile. All screenshots show sample data.</figcaption>
+          </figure>
+        </div>
+
+        <div class="gallery">
+          <h3 class="gallery-heading">Feature Walkthrough <span class="gallery-hint">(click any image to enlarge)</span></h3>
+
+          <div class="filter-bar" role="group" aria-label="Filter LaraShop screenshots">
+            <button type="button" class="chip is-active" data-filter="all" aria-pressed="true">All (8)</button>
+            <button type="button" class="chip" data-filter="buyer" aria-pressed="false">Buyer (4)</button>
+            <button type="button" class="chip" data-filter="admin" aria-pressed="false">Admin (4)</button>
+          </div>
+
+          <div class="gallery-grid">
+            <article class="shot-card is-wide" data-category="buyer">
+              <button type="button" class="shot-trigger" data-full="assets/larashop/home.webp" aria-label="Enlarge Categories &amp; Featured Products screenshot">
+                <img src="assets/larashop/home-thumb.webp" alt="LaraShop home page showing eight product categories and a row of featured products" width="960" height="600" loading="lazy">
+              </button>
+              <header>
+                <h4>Categories &amp; Featured Products</h4>
+                <span class="badge">Buyer</span>
+              </header>
+              <p>Home page with eight product categories and hand-picked products below the main banner.</p>
+            </article>
+
+            <article class="shot-card is-wide" data-category="buyer">
+              <button type="button" class="shot-trigger" data-full="assets/larashop/catalog.webp" aria-label="Enlarge Catalog &amp; Filters screenshot">
+                <img src="assets/larashop/catalog-thumb.webp" alt="LaraShop catalog with a category, brand, and price filter panel beside a grid of products" width="960" height="600" loading="lazy">
+              </button>
+              <header>
+                <h4>Catalog &amp; Filters</h4>
+                <span class="badge">Buyer</span>
+              </header>
+              <p>75 products with search, category, brand, and price filters.</p>
+            </article>
+
+            <article class="shot-card" data-category="buyer">
+              <button type="button" class="shot-trigger" data-full="assets/larashop/product.webp" aria-label="Enlarge Product Variants screenshot">
+                <img src="assets/larashop/product-thumb.webp" alt="LaraShop product page for an Oxford shirt with size L and light blue selected" width="960" height="600" loading="lazy">
+              </button>
+              <header>
+                <h4>Product Variants</h4>
+                <span class="badge">Buyer</span>
+              </header>
+              <p>Size and color options, each combination with its own stock and SKU.</p>
+            </article>
+
+            <article class="shot-card" data-category="buyer">
+              <button type="button" class="shot-trigger" data-full="assets/larashop/cart.webp" aria-label="Enlarge Guest Cart screenshot">
+                <img src="assets/larashop/cart-thumb.webp" alt="LaraShop shopping cart with three products, quantity controls, and an order total" width="960" height="600" loading="lazy">
+              </button>
+              <header>
+                <h4>Guest Cart</h4>
+                <span class="badge">Buyer</span>
+              </header>
+              <p>Visitors can fill the cart first. It is merged into the account after sign-in.</p>
+            </article>
+
+            <article class="shot-card" data-category="admin">
+              <button type="button" class="shot-trigger" data-full="assets/larashop/admin-dashboard.webp" aria-label="Enlarge Sales Dashboard screenshot">
+                <img src="assets/larashop/admin-dashboard-thumb.webp" alt="LaraShop admin dashboard with revenue, order, buyer, and stock figures plus three work queues" width="960" height="600" loading="lazy">
+              </button>
+              <header>
+                <h4>Sales Dashboard</h4>
+                <span class="badge badge-blue">Admin</span>
+              </header>
+              <p>Revenue, orders, and buyers by period, with a list of work that needs action.</p>
+            </article>
+
+            <article class="shot-card" data-category="admin">
+              <button type="button" class="shot-trigger" data-full="assets/larashop/admin-orders.webp" aria-label="Enlarge Order Management screenshot">
+                <img src="assets/larashop/admin-orders-thumb.webp" alt="LaraShop admin order table with status tabs, filters, invoice numbers, totals, and payment status" width="960" height="600" loading="lazy">
+              </button>
+              <header>
+                <h4>Order Management</h4>
+                <span class="badge badge-blue">Admin</span>
+              </header>
+              <p>Filter by status, payment, and date, then export the result to CSV.</p>
+            </article>
+
+            <article class="shot-card" data-category="admin">
+              <button type="button" class="shot-trigger" data-full="assets/larashop/admin-products.webp" aria-label="Enlarge Product Management screenshot">
+                <img src="assets/larashop/admin-products-thumb.webp" alt="LaraShop admin product table with photos, categories, prices, stock, and status" width="960" height="600" loading="lazy">
+              </button>
+              <header>
+                <h4>Product Management</h4>
+                <span class="badge badge-blue">Admin</span>
+              </header>
+              <p>Prices, variants, stock levels, and visibility for the whole catalog.</p>
+            </article>
+
+            <article class="shot-card" data-category="admin">
+              <button type="button" class="shot-trigger" data-full="assets/larashop/admin-returns.webp" aria-label="Enlarge Returns &amp; Refunds screenshot">
+                <img src="assets/larashop/admin-returns-thumb.webp" alt="LaraShop admin return request showing the reason, a photo, the item, and the refund amount" width="960" height="600" loading="lazy">
+              </button>
+              <header>
+                <h4>Returns &amp; Refunds</h4>
+                <span class="badge badge-blue">Admin</span>
+              </header>
+              <p>Review the reason and photo, approve the return, and record the refund.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Warticket -->
+    <section id="warticket" class="section">
       <div class="container">
         <div class="section-head">
           <p class="eyebrow">Live Application &middot; Open Demo</p>
@@ -286,140 +432,120 @@
           </figure>
         </div>
 
-        <h3 class="gallery-heading">Feature Walkthrough <span class="gallery-hint">(earlier interface, click any image to enlarge)</span></h3>
+        <div class="gallery">
+          <h3 class="gallery-heading">Feature Walkthrough <span class="gallery-hint">(click any image to enlarge)</span></h3>
 
-        <div class="filter-bar" role="group" aria-label="Filter Warticket screenshots">
-          <button type="button" class="chip is-active" data-filter="all" aria-pressed="true">All (8)</button>
-          <button type="button" class="chip" data-filter="buyer" aria-pressed="false">Buyer Storefront (3)</button>
-          <button type="button" class="chip" data-filter="admin" aria-pressed="false">Admin Console (5)</button>
-        </div>
+          <div class="filter-bar" role="group" aria-label="Filter Warticket screenshots">
+            <button type="button" class="chip is-active" data-filter="all" aria-pressed="true">All (8)</button>
+            <button type="button" class="chip" data-filter="buyer" aria-pressed="false">Buyer (3)</button>
+            <button type="button" class="chip" data-filter="admin" aria-pressed="false">Admin (5)</button>
+          </div>
 
-        <div class="gallery-grid" id="warticket-gallery">
-          <article class="shot-card" data-category="buyer">
-            <button type="button" class="shot-trigger" data-index="0" aria-label="Enlarge Buyer Storefront Hero screenshot">
-              <img src="assets/warticket/buyer-hero.webp" alt="Warticket public buyer storefront featuring event search bar and upcoming event preview cards" width="1440" height="695" loading="lazy">
-            </button>
-            <header>
-              <h4>Storefront Hero &amp; Search</h4>
-              <span class="badge">Buyer</span>
-            </header>
-            <p>Clean landing page with keyword/city search, navigation across events, orders, and e-tickets.</p>
-          </article>
+          <div class="gallery-grid">
+            <article class="shot-card is-wide" data-category="buyer">
+              <button type="button" class="shot-trigger" data-full="assets/warticket/buyer-hero.webp" aria-label="Enlarge Featured Concerts screenshot">
+                <img src="assets/warticket/buyer-hero-thumb.webp" alt="Warticket home page featuring the Midnight Jazz Royale concert with date, venue, and price" width="960" height="600" loading="lazy">
+              </button>
+              <header>
+                <h4>Featured Concerts</h4>
+                <span class="badge">Buyer</span>
+              </header>
+              <p>Landing page with a featured concert, its schedule, venue, and starting price.</p>
+            </article>
 
-          <article class="shot-card" data-category="buyer">
-            <button type="button" class="shot-trigger" data-index="1" aria-label="Enlarge Event Detail Page screenshot">
-              <img src="assets/warticket/buyer-event-detail.webp" alt="Jakarta Music Festival event detail page showing banner image, schedule, venue, and ticket selector panel" width="1440" height="695" loading="lazy">
-            </button>
-            <header>
-              <h4>Event Detail View</h4>
-              <span class="badge">Buyer</span>
-            </header>
-            <p>Structured event schedule, location card, description, and sticky ticket picker sidebar.</p>
-          </article>
+            <article class="shot-card is-wide" data-category="buyer">
+              <button type="button" class="shot-trigger" data-full="assets/warticket/buyer-schedule.webp" aria-label="Enlarge Concert Schedule &amp; Search screenshot">
+                <img src="assets/warticket/buyer-schedule-thumb.webp" alt="Warticket concert schedule with a search box, genre tabs, and concert cards" width="960" height="600" loading="lazy">
+              </button>
+              <header>
+                <h4>Concert Schedule &amp; Search</h4>
+                <span class="badge">Buyer</span>
+              </header>
+              <p>56 concerts with search by title or city, genre tabs, and sorting.</p>
+            </article>
 
-          <article class="shot-card" data-category="buyer">
-            <button type="button" class="shot-trigger" data-index="2" aria-label="Enlarge Ticket Tier Selection screenshot">
-              <img src="assets/warticket/buyer-ticket-tiers.webp" alt="Ticket tier selection showing Early Bird, Reguler, and VIP prices with live remaining stock and checkout button" width="1440" height="695" loading="lazy">
-            </button>
-            <header>
-              <h4>Tiered Ticket Selection</h4>
-              <span class="badge">Buyer</span>
-            </header>
-            <p>Real-time remaining quota across Early Bird, Regular, and VIP tiers with instant total calculation.</p>
-          </article>
+            <article class="shot-card" data-category="buyer">
+              <button type="button" class="shot-trigger" data-full="assets/warticket/buyer-event-detail.webp" aria-label="Enlarge Ticket Selection screenshot">
+                <img src="assets/warticket/buyer-event-detail-thumb.webp" alt="Warticket concert page with two Reguler and two VIP tickets selected and the total price" width="960" height="600" loading="lazy">
+              </button>
+              <header>
+                <h4>Ticket Selection</h4>
+                <span class="badge">Buyer</span>
+              </header>
+              <p>Remaining quota for each ticket type and a total that updates instantly.</p>
+            </article>
 
-          <article class="shot-card" data-category="admin">
-            <button type="button" class="shot-trigger" data-index="3" aria-label="Enlarge Admin Dashboard screenshot">
-              <img src="assets/warticket/admin-dashboard.webp" alt="Admin dashboard showing total revenue banner, paid orders KPI, per-event sales progress bars, and recent orders" width="1440" height="695" loading="lazy">
-            </button>
-            <header>
-              <h4>Admin Sales Dashboard</h4>
-              <span class="badge badge-blue">Admin</span>
-            </header>
-            <p>Paid revenue summary, pending vs. issued tickets, check-in ratio, and per-event quota bars.</p>
-          </article>
+            <article class="shot-card" data-category="admin">
+              <button type="button" class="shot-trigger" data-full="assets/warticket/admin-dashboard.webp" aria-label="Enlarge Admin Sales Dashboard screenshot">
+                <img src="assets/warticket/admin-dashboard-thumb.webp" alt="Warticket admin dashboard with total revenue, order counts, sales per event, and recent orders" width="960" height="600" loading="lazy">
+              </button>
+              <header>
+                <h4>Admin Sales Dashboard</h4>
+                <span class="badge badge-blue">Admin</span>
+              </header>
+              <p>Paid revenue, order and check-in counts, sales per event, and recent orders.</p>
+            </article>
 
-          <article class="shot-card" data-category="admin">
-            <button type="button" class="shot-trigger" data-index="4" aria-label="Enlarge Event Management Table screenshot">
-              <img src="assets/warticket/admin-events.webp" alt="Admin event management table displaying events with dates, Published or Draft statuses, quota sold, and CRUD actions" width="1440" height="695" loading="lazy">
-            </button>
-            <header>
-              <h4>Event Management CRUD</h4>
-              <span class="badge badge-blue">Admin</span>
-            </header>
-            <p>Manage event schedules, Draft vs. Published visibility, sold ratios, and quick tier shortcuts.</p>
-          </article>
+            <article class="shot-card" data-category="admin">
+              <button type="button" class="shot-trigger" data-full="assets/warticket/admin-events.webp" aria-label="Enlarge Event Management screenshot">
+                <img src="assets/warticket/admin-events-thumb.webp" alt="Warticket admin event table with photos, dates, status, tickets sold, and action buttons" width="960" height="600" loading="lazy">
+              </button>
+              <header>
+                <h4>Event Management</h4>
+                <span class="badge badge-blue">Admin</span>
+              </header>
+              <p>Schedules, publication status, and tickets sold for every event.</p>
+            </article>
 
-          <article class="shot-card" data-category="admin">
-            <button type="button" class="shot-trigger" data-index="5" aria-label="Enlarge Ticket Types Manager screenshot">
-              <img src="assets/warticket/admin-ticket-types.webp" alt="Admin ticket type manager form alongside table of Early Bird, Reguler, and VIP pricing, quota, sold, and remaining stock" width="1440" height="695" loading="lazy">
-            </button>
-            <header>
-              <h4>Ticket Tier &amp; Quota Editor</h4>
-              <span class="badge badge-blue">Admin</span>
-            </header>
-            <p>Per-event category pricing, total quota, sold counts, and remaining inventory management.</p>
-          </article>
+            <article class="shot-card" data-category="admin">
+              <button type="button" class="shot-trigger" data-full="assets/warticket/admin-ticket-types.webp" aria-label="Enlarge Ticket Types &amp; Quota screenshot">
+                <img src="assets/warticket/admin-ticket-types-thumb.webp" alt="Warticket admin page with a form for adding ticket types beside a table of prices and quotas" width="960" height="600" loading="lazy">
+              </button>
+              <header>
+                <h4>Ticket Types &amp; Quota</h4>
+                <span class="badge badge-blue">Admin</span>
+              </header>
+              <p>Price, quota, tickets sold, and remaining stock for each ticket type.</p>
+            </article>
 
-          <article class="shot-card" data-category="admin">
-            <button type="button" class="shot-trigger" data-index="6" aria-label="Enlarge Transactions List screenshot">
-              <img src="assets/warticket/admin-orders.webp" alt="Admin transactions log with status filter pills, search box, invoice codes, and Paid or Expired badges" width="1440" height="695" loading="lazy">
-            </button>
-            <header>
-              <h4>Transactions &amp; Status Filters</h4>
-              <span class="badge badge-blue">Admin</span>
-            </header>
-            <p>Filter orders across All, Pending, Paid, Expired, and Failed states with invoice/email search.</p>
-          </article>
+            <article class="shot-card" data-category="admin">
+              <button type="button" class="shot-trigger" data-full="assets/warticket/admin-orders.webp" aria-label="Enlarge Transactions &amp; Status Filters screenshot">
+                <img src="assets/warticket/admin-orders-thumb.webp" alt="Warticket admin transaction list with status filters, a search box, and paid and expired orders" width="960" height="600" loading="lazy">
+              </button>
+              <header>
+                <h4>Transactions &amp; Status Filters</h4>
+                <span class="badge badge-blue">Admin</span>
+              </header>
+              <p>Search orders and filter them by payment, expiry, and refund status.</p>
+            </article>
 
-          <article class="shot-card" data-category="admin">
-            <button type="button" class="shot-trigger" data-index="7" aria-label="Enlarge QR Check-in Scanner screenshot">
-              <img src="assets/warticket/admin-qr-scanner.webp" alt="Admin QR code check-in scanner view with camera activation control, scan result panel, and manual ticket code input" width="1440" height="695" loading="lazy">
-            </button>
-            <header>
-              <h4>QR Gate Check-In Scanner</h4>
-              <span class="badge badge-blue">Admin</span>
-            </header>
-            <p>On-site camera QR verification panel paired with a manual ticket code lookup fallback.</p>
-          </article>
+            <article class="shot-card" data-category="admin">
+              <button type="button" class="shot-trigger" data-full="assets/warticket/admin-qr-scanner.webp" aria-label="Enlarge QR Gate Check-In screenshot">
+                <img src="assets/warticket/admin-qr-scanner-thumb.webp" alt="Warticket admin check-in page with a concert selector, camera panel, and scan result area" width="960" height="600" loading="lazy">
+              </button>
+              <header>
+                <h4>QR Gate Check-In</h4>
+                <span class="badge badge-blue">Admin</span>
+              </header>
+              <p>Scan tickets with the camera for the selected concert, or enter the code by hand.</p>
+            </article>
+          </div>
         </div>
       </div>
     </section>
 
     <!-- Other Public Projects -->
-    <section id="projects" class="section">
+    <section id="projects" class="section section-alt">
       <div class="container">
         <div class="section-head">
           <p class="eyebrow">Public Repositories</p>
           <h2>More Projects</h2>
           <p class="section-desc">
-            LaraShop is live with demo accounts. The other projects are smaller builds that explore cloud deployment, marketplace integration, and AI support.
+            Smaller builds that explore cloud deployment, marketplace integration, and AI support.
           </p>
         </div>
 
         <div class="projects-grid">
-          <article class="project-card">
-            <header>
-              <span class="badge badge-green">Live</span>
-              <h3><a href="https://larashop.my.id" class="card-link" target="_blank" rel="noopener noreferrer">LaraShop</a></h3>
-            </header>
-            <div>
-              <p>Online store with an admin panel, from product variants and coupons to returns and refunds. Row locking prevents the same stock from being sold twice. 525 automated tests run on GitHub Actions.</p>
-              <ul class="tag-list">
-                <li>Laravel 13</li>
-                <li>Sanctum</li>
-                <li>React 19</li>
-                <li>MySQL</li>
-                <li>Tailwind CSS 4</li>
-              </ul>
-            </div>
-            <footer>
-              <a href="https://larashop.my.id/login?demo" target="_blank" rel="noopener noreferrer">Store Demo <span class="visually-hidden">for LaraShop</span></a>
-              <a href="https://panel.larashop.my.id/login?demo=1" target="_blank" rel="noopener noreferrer">Admin Demo <span class="visually-hidden">for LaraShop</span></a>
-              <a href="https://github.com/pungkyrama/larashop-ecommerce-" target="_blank" rel="noopener noreferrer">Code <span class="visually-hidden">for LaraShop</span></a>
-            </footer>
-          </article>
-
           <article class="project-card">
             <header>
               <span class="badge badge-blue">Active POC</span>
@@ -490,7 +616,7 @@
     </section>
 
     <!-- Skills & Principles -->
-    <section id="skills" class="section section-alt">
+    <section id="skills" class="section">
       <div class="container">
         <div class="section-head">
           <p class="eyebrow">Capabilities &amp; Approach</p>
@@ -534,7 +660,7 @@
     </section>
 
     <!-- Contact -->
-    <section id="contact" class="section">
+    <section id="contact" class="section section-alt">
       <div class="container">
         <div class="contact-card">
           <div>
@@ -569,7 +695,7 @@
     </div>
   </footer>
 
-  <!-- Native Modal Lightbox for Warticket Screenshots -->
+  <!-- Native Modal Lightbox for Screenshots -->
   <dialog id="lightbox" closedby="any" aria-labelledby="lightbox-title" class="lightbox">
     <div class="lightbox-head">
       <h1 id="lightbox-title" class="lightbox-title">Screenshot Preview</h1>
@@ -579,7 +705,7 @@
       </form>
     </div>
     <figure class="lightbox-body">
-      <img id="lightbox-img" src="" alt="" width="1440" height="695">
+      <img id="lightbox-img" src="" alt="" width="1920" height="1200">
       <figcaption id="lightbox-caption"></figcaption>
     </figure>
     <div class="lightbox-nav">
