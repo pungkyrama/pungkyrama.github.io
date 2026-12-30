@@ -1,6 +1,6 @@
 # pungkyrama.github.io
 
-Static engineering portfolio of **Pungky Rama** (Full-Stack Programmer), published with **GitHub Pages** at <https://pungkyrama.github.io>.
+Static engineering portfolio of **Pungky Rama** (Full-Stack Developer), published with **GitHub Pages** at <https://pungkyrama.github.io>.
 
 ## What's Inside
 
